@@ -5,6 +5,8 @@ developer with nearly three years of experience. It highlights verified career h
 selected enterprise and freelance projects, Flutter / Android skills, AI-enabled app
 development, education, certifications, languages, and direct contact details.
 
+Live portfolio: https://manju0932.github.io/Manju-Haridas-Vyavahare-Developer-Portfolio/
+
 The project gallery covers a Flutter/Python chatbot, HR and workforce logistics, B2B sales
 and SAP integrations, omnichannel retail, offline-first Android, field sales, QR-based
 vehicle intake, and institutional attendance tools.
