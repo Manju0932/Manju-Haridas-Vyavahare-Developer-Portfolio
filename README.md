@@ -1,2 +1,21 @@
-# Manju-Haridas-Vyavahare-Developer-Portfolio
-Personal portfolio website highlighting nearly 3 years of experience building cross-platform mobile applications with **Flutter &amp; Dart**, native Android (**Kotlin/Java**), **ASP.NET Core Web API**, **SQL Server**, **SAP ERP / S/4HANA** integrations, and **AI-enabled mobile applications**.
+# Manju Vyavahare — Developer Portfolio
+
+A responsive portfolio for Manju Haridas Vyavahare, a Flutter and mobile application
+developer with nearly three years of experience. It highlights verified career history,
+selected enterprise and freelance projects, Flutter / Android skills, AI-enabled app
+development, education, certifications, languages, and direct contact details.
+
+The project gallery covers a Flutter/Python chatbot, HR and workforce logistics, B2B sales
+and SAP integrations, omnichannel retail, offline-first Android, field sales, QR-based
+vehicle intake, and institutional attendance tools.
+
+## Run locally
+
+The site is built with plain HTML, CSS, and JavaScript and has no build step or package
+dependencies. Open `index.html` in a browser, or serve the project folder with:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
