@@ -24,14 +24,15 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Prepare website files
+        run: |
+          mkdir _site
+          cp index.html styles.css script.js favicon.svg _site/
+
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            styles.css
-            script.js
-            favicon.svg
+          path: _site
           retention-days: 1
 
       - name: Deploy to GitHub Pages
